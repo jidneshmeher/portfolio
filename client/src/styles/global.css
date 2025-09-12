@@ -2,4 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
-  
+body, html {
+    background-color: #010314;
+    overscroll-behavior: none;
+    touch-action: pan-y;
+    -ms-touch-action: pan-y;
+}

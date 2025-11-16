@@ -15,6 +15,7 @@ import {
   SiFirebase,
   SiPostman,
   SiFigma,
+  SiNextdotjs,
   SiGreensock,
 } from "react-icons/si";
 import { gsap } from "gsap";
@@ -26,10 +27,11 @@ const skillsData = {
     { name: "CSS3", icon: <SiCss3 className="text-blue-400" /> },
     { name: "JavaScript", icon: <SiJavascript className="text-yellow-400" /> },
     { name: "TypeScript", icon: <SiTypescript className="text-blue-500" /> },
+    { name: "React.js", icon: <FaReact className="text-sky-400" /> },
+    { name: "Next.js", icon: <SiNextdotjs className="text-black dark:text-white" /> },
+    { name: "Redux", icon: <SiRedux className="text-purple-600" /> },
     { name: "Tailwind", icon: <SiTailwindcss className="text-cyan-400" /> },
     { name: "Bootstrap", icon: <SiBootstrap className="text-purple-500" /> },
-    { name: "React.js", icon: <FaReact className="text-sky-400" /> },
-    { name: "Redux", icon: <SiRedux className="text-purple-600" /> },
   ],
   Backend: [
     { name: "Node.js", icon: <FaNodeJs className="text-green-500" /> },
@@ -43,7 +45,7 @@ const skillsData = {
   ],
   Others: [
     { name: "Git", icon: <FaGithub className="text-orange-500" /> },
-    { name: "GitHub", icon: <FaGithub className="text-white" /> },
+    { name: "GitHub", icon: <FaGithub className="text-black dark:text-white" /> },
     { name: "AWS", icon: <FaAws className="text-orange-400" /> },
     { name: "Firebase", icon: <SiFirebase className="text-yellow-400" /> },
     { name: "Postman", icon: <SiPostman className="text-orange-400" /> },

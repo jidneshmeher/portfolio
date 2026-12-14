@@ -55,6 +55,16 @@ export default function Experience() {
 
   const experiences = [
     {
+      role: "Jr. Full Stack Trainee Intern",
+      company: "Solution Cone (On-Site)",
+      duration: "December 2025 — July 2026",
+      highlights: [
+        "Developed full-stack application features using Next.js, Node.js, Express, and SQL/NoSQL databases.",
+        "Designed and implemented REST APIs, handled authentication workflows, and optimized backend operations for production applications.",
+        "Collaborated with the development team on feature implementation, debugging, database updates, and API integration.",
+      ],
+    },
+    {
       role: "JavaScript Developer Intern",
       company: "Mira Advanced Engineering (Remote)",
       duration: "June 2023 — July 2023",

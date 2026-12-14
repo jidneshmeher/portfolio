@@ -4,6 +4,7 @@ import { useGSAP } from "@gsap/react";
 import ShopEaseImg from "../assets/images/shopease.webp";
 import FeedbackHubImg from "../assets/images/feedbackhub.webp";
 import ClockCraftImg from "../assets/images/clockcraft.webp";
+import MarkitImg from "../assets/images/markit.webp";
 
 export default function Projects() {
   const container = useRef();
@@ -34,6 +35,15 @@ export default function Projects() {
   }, { scope: container });
 
   const projects = [
+    {
+      title: "Markit",
+      description:
+        "Full-stack bookmark manager with secure authentication, bookmark collections, search, favorites, archive, and trash management with recovery options.",
+      techStack: "Next.js, TypeScript, MongoDB, Auth.js",
+      liveLink: "https://markit-nine-eta.vercel.app/",
+      codeLink: "https://github.com/jidneshmeher/markit",
+      image: MarkitImg,
+    },
     {
       title: "ShopEase",
       description:

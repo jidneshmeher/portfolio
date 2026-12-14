@@ -57,7 +57,7 @@ export default function Experience() {
     {
       role: "Jr. Full Stack Trainee Intern",
       company: "Solution Cone (On-Site)",
-      duration: "December 2025 — July 2026",
+      duration: "December 2025 — May 2026",
       highlights: [
         "Developed full-stack application features using Next.js, Node.js, Express, and SQL/NoSQL databases.",
         "Designed and implemented REST APIs, handled authentication workflows, and optimized backend operations for production applications.",
